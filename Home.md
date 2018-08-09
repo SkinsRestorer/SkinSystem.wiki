@@ -5,8 +5,7 @@ Welcome to the **SkinSystem** wiki. Here you will find a documentation for the *
 The **lastest version** for this project can be found on [release page](https://github.com/riflowth/SkinSystem/releases)
 ***
 
-### Choose your language for documentation
-Support languages:
-- [English]()
-- [ไทย]()
+### Language
+You can select your language for a documentation by select on *sidebar*.
+It have more language such as ไทย, English
 
