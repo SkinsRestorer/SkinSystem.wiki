@@ -2,7 +2,7 @@
 
 ***
 Welcome to the **SkinSystem** wiki. Here you will find a documentation for the **SkinSystem**, how to install, configure.
-The **lastest version** for this project can be found on [release page](https://github.com/riflowth/SkinSystem/releases)
+The **lastest version** for this project can be found on [release page](https://github.com/riflowth/SkinSystem/releases). 👍 
 ***
 
 ### Language
