@@ -1,4 +1,3 @@
 ## Installation
-- Language
-   - [ไทย]()
-   - [English]()
+- [ไทย]()
+- [English]()
