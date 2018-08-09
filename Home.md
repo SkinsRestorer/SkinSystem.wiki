@@ -7,5 +7,8 @@ The **lastest version** for this project can be found on [release page](https://
 
 ### Language
 You can select your language for a documentation by select on *sidebar*.
-It have more language such as ไทย, English
+- Support language
+   - ไทย
+   - English
+
 
