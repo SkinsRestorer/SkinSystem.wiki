@@ -16,6 +16,6 @@ You can select your language for a documentation by select on *sidebar*.
 
 If this project makes your **life** better, *you can give me a pack of candy :)*
 
-<a href="https://www.paypal.me/wheprakhone"><img src="https://raw.githubusercontent.com/riflowth/SkinSystem/master/src/donate-paypal.png" height="32px" width="auto"></a> <-- Click here
+<a href="https://www.paypal.me/wheprakhone"><img src="https://raw.githubusercontent.com/riflowth/SkinSystem/master/src/donate-paypal.png" height="32px" width="auto"></a>
 
 
