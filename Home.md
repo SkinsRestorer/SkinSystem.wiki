@@ -9,6 +9,5 @@ The **lastest version** for this project can be found on [release page](https://
 You can select your language for a documentation by select on *sidebar*.
 - Support language
    - ไทย
-   - English
 
 
