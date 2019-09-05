@@ -33,7 +33,7 @@ A configuration template for **SkinSystem** 1.7.2.
     'database' => '',
     'skintable' => 'Skins',
     'playertable' => 'Players',
-    'username' => 'root',
+    'username' => '',
     'password' => ''
   ],
   /* Cache Configuration */
