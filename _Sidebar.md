@@ -1,1 +1,2 @@
-- [**Configuration**]()
+- [**Home**](https://github.com/riflowth/SkinSystem/wiki)
+- [**Configuration**](https://github.com/riflowth/SkinSystem/wiki/Configuration)
