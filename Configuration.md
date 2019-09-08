@@ -2,6 +2,8 @@ A configuration template for **SkinSystem** 1.7.2.
 
 *(For someone who can't pass an installation)*
 
+**File name**: `config.nogit.php`
+
 ```php
 <?php return [
   'version' => '1.7.2',
